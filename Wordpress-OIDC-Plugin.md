@@ -1,7 +1,11 @@
 ## March 20, Updating Code Base: 
+
 * Here is an issue in the repo of the project owner asking for advice on how best to update the code base so as to enable support for more than one IdP:  
 
 https://github.com/jumbojett/Wordpress-OpenID-Connect-Login/issues/5
+
+* Also of interest is this repo with a bare bones PHP OIDC implementation (but note - it does not support dynamic registration):    
+https://github.com/jumbojett/OpenID-Connect-PHP 
 
 ## July, 2014 Proof of Concept Deployment 
 
