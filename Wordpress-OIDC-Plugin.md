@@ -1,3 +1,10 @@
+## March 20, Updating Code Base: 
+* Here is an issue in the repo of the project owner asking for advice on how best to update the code base so as to enable support for more than one IdP:  
+
+https://github.com/jumbojett/Wordpress-OpenID-Connect-Login/issues/5
+
+## July, 2014 Proof of Concept Deployment 
+
 ----- Original Message -----
 ...
 Thanks for reaching out. As I mentioned to Dazza, there’s an existing open source implementation of OpenID Connect for Wordpress that you will probably want to look at instead of writing something from scratch. That’s available here:
