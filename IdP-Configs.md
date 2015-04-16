@@ -5,7 +5,7 @@ https://help.github.com/enterprise/11.10.340/admin/articles/configuring-github-o
 
 The following seems relevant for puzzling out the proper GitHub callback URI for OAuth 2:
 
-[A Google Search])https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=github%20authorization%20callback%20url) of github authorization callback url
+[A Google Search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=github%20authorization%20callback%20url) of github authorization callback url
 
 [Configuring GitHub OAuth](https://help.github.com/enterprise/11.10.340/admin/articles/configuring-github-oauth/)
 
