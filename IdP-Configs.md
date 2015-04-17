@@ -9,6 +9,10 @@ We hope for OpenID Connect
 
 GitHub
 ------
+
+[Basics of Authentication](https://developer.github.com/guides/basics-of-authentication/) and [OAuth](https://developer.github.com/v3/oauth/) are good resources.
+
+
 The following seems relevant for puzzling out the proper GitHub callback URI for OAuth 2:
 
 [A Google Search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=github%20authorization%20callback%20url) of github authorization callback url
