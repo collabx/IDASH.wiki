@@ -1,5 +1,7 @@
 This page is to help people figure out how to configure OIDC appliation
 
+You may find the list of [ID Providers](https://github.com/jumbojett/OpenID-Connect-PHP/wiki/ID-Providers) a better source of information.
+
 Developer Notes
 ---------------
 We hope for OpenID Connect
